@@ -1,0 +1,6 @@
+{
+  "name": "SHAVI Coffee Roasters",
+  "description": "Premium specialty coffee roastery based in Tbilisi, Georgia. Exceptionally roasted beans, quick ordering and payment in GEL, and fast local delivery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
